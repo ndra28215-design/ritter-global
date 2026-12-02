@@ -1,0 +1,1053 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RITTER GLOBAL SERVICES | Expedition Vehicle Experts</title>
+<meta name="description" content="Nearly 50 years of expedition vehicle expertise. Global consulting, technical support, service, products and preowned expedition vehicles.">
+
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      colors: {
+        ink: '#171B1D',
+        charcoal: '#242A2C',
+        orange: '#C96D36',
+        teal: '#169D9F',
+        paper: '#F3F2EE'
+      },
+      fontFamily: {
+        display: ['Barlow Condensed', 'sans-serif'],
+        body: ['DM Sans', 'sans-serif']
+      }
+    }
+  }
+}
+</script>
+
+<style>
+html { scroll-behavior:smooth; }
+body { font-family:'DM Sans',sans-serif; }
+.display { font-family:'Barlow Condensed',sans-serif; }
+.hero {
+  background:
+  linear-gradient(90deg,rgba(10,14,15,.93) 0%,rgba(10,14,15,.72) 45%,rgba(10,14,15,.12) 100%),
+  url('hero.png') center 55%/cover no-repeat;
+}
+.section-label {
+  color:#C96D36;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+.image-card { overflow:hidden; }
+.image-card img { transition:transform .7s ease; }
+.image-card:hover img { transform:scale(1.055); }
+.nav-link { transition:color .2s; }
+.nav-link:hover { color:#C96D36; }
+.btn-primary {
+  background:#C96D36;
+  transition:all .25s;
+}
+.btn-primary:hover {
+  background:#a95526;
+  transform:translateY(-2px);
+}
+.vehicle-overlay {
+  background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 75%);
+}
+</style>
+</head>
+
+<body class="bg-white text-ink">
+
+<!-- =====================================================
+     01. TOP ANNOUNCEMENT / BREAKING NEWS
+     Edit the announcement text directly here.
+     ===================================================== -->
+
+<div class="bg-orange text-white px-5 py-2.5 text-center text-xs md:text-sm font-semibold tracking-wide">
+  <span class="mr-2">●</span>
+  <span data-en="LATEST NEWS — Discover our latest expedition vehicle projects and services."
+        data-de="AKTUELLE NEWS — Entdecken Sie unsere neuesten Expeditionsfahrzeug-Projekte und Services.">
+    LATEST NEWS — Discover our latest expedition vehicle projects and services.
+  </span>
+  <a href="#news" class="underline ml-2">Read more →</a>
+</div>
+
+
+<!-- =====================================================
+     02. HEADER / NAVIGATION
+     Logo file: logo-RGS.jpg
+     ===================================================== -->
+
+<header class="bg-ink text-white sticky top-0 z-50 border-b border-white/10">
+  <div class="max-w-[1440px] mx-auto px-5 lg:px-10">
+
+    <div class="h-20 flex items-center justify-between">
+
+      <a href="#" class="flex items-center gap-3">
+        <img src="logo-2.png"
+             alt="Ritter Global Services"
+             class="w-14 h-14 object-contain"
+             onerror="this.style.display='none'">
+      </a>
+
+      <nav class="hidden xl:flex items-center gap-6 text-[12px] font-semibold tracking-wide">
+        <a href="#" class="nav-link">HOME</a>
+        <a href="#company" class="nav-link">COMPANY</a>
+        <a href="#consulting" class="nav-link">CONSULTING</a>
+        <a href="#support" class="nav-link">SUPPORT</a>
+        <a href="#service" class="nav-link">SERVICE</a>
+        <a href="#products" class="nav-link">PRODUCTS</a>
+        <a href="#preowned" class="nav-link">PREOWNED</a>
+        <a href="#news" class="nav-link">NEWS</a>
+        <a href="#contact" class="nav-link">CONTACT</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="flex gap-1 text-xs font-bold">
+          <button onclick="setLanguage('en')" id="lang-en" class="text-orange">EN</button>
+          <span class="text-white/30">|</span>
+          <button onclick="setLanguage('de')" id="lang-de" class="text-white/60">DE</button>
+        </div>
+
+        <a href="#contact"
+           class="hidden md:block border border-orange px-5 py-3 text-[10px] font-bold tracking-widest hover:bg-orange transition">
+          GET IN TOUCH ↗
+        </a>
+
+        <button id="menu-toggle"
+                class="xl:hidden text-white text-2xl px-2"
+                aria-label="Open navigation"
+                aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <nav id="mobile-menu" class="hidden xl:hidden pb-6 flex-col gap-4 text-sm font-semibold">
+      <a href="#" onclick="closeMenu()">HOME</a>
+      <a href="#company" onclick="closeMenu()">COMPANY</a>
+      <a href="#consulting" onclick="closeMenu()">CONSULTING</a>
+      <a href="#support" onclick="closeMenu()">SUPPORT</a>
+      <a href="#service" onclick="closeMenu()">SERVICE</a>
+      <a href="#products" onclick="closeMenu()">PRODUCTS</a>
+      <a href="#preowned" onclick="closeMenu()">PREOWNED</a>
+      <a href="#news" onclick="closeMenu()">NEWS</a>
+      <a href="#contact" onclick="closeMenu()">CONTACT</a>
+    </nav>
+
+  </div>
+</header>
+
+
+<!-- =====================================================
+     03. HERO SECTION
+     IMAGE: Large expedition vehicle photograph.
+     File: hero-expedition-truck.jpg
+     Recommended: landscape, 1920 x 1100 px or larger.
+     Search keyword:
+     "premium expedition truck remote landscape"
+     ===================================================== -->
+
+<section class="hero min-h-[620px] lg:min-h-[700px] flex items-center text-white">
+
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-16 w-full py-24">
+
+    <div class="max-w-3xl">
+
+      <div class="flex items-center gap-3 mb-7">
+        <span class="w-12 h-[2px] bg-orange"></span>
+        <span class="text-orange tracking-[4px] text-xs font-bold">
+          RITTER GLOBAL SERVICES GmbH
+        </span>
+      </div>
+
+      <h1 class="display text-6xl sm:text-7xl lg:text-[104px] font-bold leading-[.91] uppercase">
+        EXPERIENCE<br>
+        THAT TAKES<br>
+        YOU <span class="text-orange">FURTHER.</span>
+      </h1>
+
+      <p class="text-white/75 text-base lg:text-lg max-w-xl leading-8 mt-8"
+         data-en="Nearly 50 years of expedition vehicle expertise. From expert consulting and technical solutions to worldwide support — we help you go further."
+         data-de="Fast 50 Jahre Erfahrung mit Expeditionsfahrzeugen. Von fachkundiger Beratung bis zum weltweiten Support — wir bringen Sie weiter.">
+        Nearly 50 years of expedition vehicle expertise. From expert consulting and technical solutions to worldwide support — we help you go further.
+      </p>
+
+      <div class="flex flex-wrap gap-4 mt-9">
+        <a href="#consulting" class="btn-primary text-white px-8 py-4 text-xs font-bold tracking-widest">
+          EXPLORE OUR SERVICES →
+        </a>
+        <a href="#company" class="border border-white/50 px-8 py-4 text-xs font-bold tracking-widest hover:bg-white hover:text-ink transition">
+          OUR STORY
+        </a>
+      </div>
+
+      <div class="flex gap-10 mt-16 pt-7 border-t border-white/20 max-w-xl">
+        <div>
+          <div class="display text-4xl font-bold text-orange">50</div>
+          <div class="text-[10px] tracking-widest text-white/60 mt-1">YEARS OF EXPERIENCE*</div>
+        </div>
+        <div>
+          <div class="display text-4xl font-bold">GLOBAL</div>
+          <div class="text-[10px] tracking-widest text-white/60 mt-1">WORLDWIDE SUPPORT</div>
+        </div>
+        <div>
+          <div class="display text-4xl font-bold">360°</div>
+          <div class="text-[10px] tracking-widest text-white/60 mt-1">VEHICLE EXPERTISE</div>
+        </div>
+      </div>
+      <p class="text-[9px] text-white/40 mt-3">*Thomas Ritter's industry experience. Nearly 50 years.</p>
+
+    </div>
+  </div>
+
+  <div class="hidden lg:block absolute right-10 bottom-12 text-white/40 text-[10px] tracking-[4px] [writing-mode:vertical-rl]">
+    BUILT FOR THE JOURNEY
+  </div>
+</section>
+
+
+<!-- =====================================================
+     04. COMPANY INTRODUCTION
+     IMAGE: Company building, supplied photo No. 3.
+     File: ritter-headquarters.jpg
+     ===================================================== -->
+
+<section id="company" class="py-24 lg:py-32 bg-paper">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+
+      <div>
+        <div class="section-label mb-5">WHO WE ARE</div>
+
+        <h2 class="display text-5xl lg:text-7xl font-bold leading-[1] uppercase">
+          KNOW-HOW<br>
+          BUILT OVER<br>
+          <span class="text-orange">DECADES.</span>
+        </h2>
+
+        <p class="text-gray-600 leading-8 mt-8">
+          RITTER GLOBAL SERVICES GmbH is your experienced partner for expedition vehicles and specialised vehicle solutions.
+        </p>
+
+        <p class="text-gray-600 leading-8 mt-4">
+          We combine decades of practical experience with independent technical expertise to help clients plan, build, maintain and operate expedition vehicles around the world.
+        </p>
+
+        <p class="text-gray-600 leading-8 mt-4">
+          From the first concept to long-term technical support, we stand alongside our clients throughout their journey.
+        </p>
+
+        <a href="#contact" class="inline-flex items-center gap-4 mt-9 text-xs font-bold tracking-widest border-b-2 border-orange pb-3">
+          DISCOVER RITTER <span class="text-orange text-lg">→</span>
+        </a>
+      </div>
+
+      <div class="relative">
+
+        <!-- REPLACE: ritter-headquarters.jpg
+             Format: JPG/WebP, landscape.
+             Source: CH photo No. 3, company building.
+             Placement: Right column of Company section. -->
+
+        <img src="Company building.jpeg"
+             alt="Ritter Global Services headquarters"
+             class="w-full h-[390px] lg:h-[510px] object-cover"
+             onerror="this.style.background='#30383B'">
+
+        <div class="absolute -bottom-7 -left-5 lg:-left-9 bg-ink text-white p-7 lg:p-9 max-w-[250px]">
+          <div class="display text-5xl font-bold text-orange">1970s</div>
+          <p class="text-xs text-white/70 leading-6 mt-2">
+            A journey shaped by experience, innovation and a passion for expedition vehicles.
+          </p>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     05. THOMAS RITTER / EXPERIENCE
+     IMAGE: Professional portrait of Thomas Ritter.
+     File: thomas-ritter.jpg
+     Search keyword if additional photo needed:
+     "expedition vehicle industry professional portrait"
+     ===================================================== -->
+
+<section class="bg-ink text-white py-24 lg:py-28">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-[.8fr_1.2fr] gap-16 items-center">
+
+      <div class="relative">
+
+        <!-- REPLACE: thomas-ritter.jpg
+             Format: JPG/WebP portrait.
+             Placement: Left column, Thomas Ritter portrait. -->
+
+        <img src="Team Thomas Ritter.JPG"
+             alt="Thomas Ritter"
+             class="w-full h-[430px] object-cover object-center"
+             onerror="this.style.background='#30383B'">
+
+        <div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-black/90 to-transparent">
+          <div class="display text-3xl font-bold">THOMAS RITTER</div>
+          <div class="text-orange text-xs tracking-widest mt-1">EXPEDITION VEHICLE EXPERT</div>
+        </div>
+      </div>
+
+      <div>
+        <div class="section-label mb-5">THE EXPERIENCE BEHIND THE NAME</div>
+
+        <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
+          KNOWLEDGE<br>
+          THAT GOES<br>
+          <span class="text-orange">BEYOND.</span>
+        </h2>
+
+        <p class="text-white/65 leading-8 mt-8">
+          With nearly five decades in the expedition vehicle industry, Thomas Ritter brings extensive practical and technical knowledge to every project.
+        </p>
+
+        <p class="text-white/65 leading-8 mt-4">
+          As founder and former Technical Director of UNICAT GmbH, he played an important role in the development and engineering of specialised expedition vehicles.
+        </p>
+
+        <p class="text-white/65 leading-8 mt-4">
+          Today, this experience is the foundation of RITTER GLOBAL SERVICES — providing independent advice, technical solutions and reliable support for expedition vehicle owners worldwide.
+        </p>
+
+        <div class="mt-9 grid grid-cols-2 gap-6 border-t border-white/15 pt-8">
+          <div>
+            <div class="display text-4xl text-orange font-bold">~50</div>
+            <p class="text-[10px] tracking-widest text-white/50 mt-2">YEARS IN THE INDUSTRY</p>
+          </div>
+          <div>
+            <div class="display text-4xl text-orange font-bold">UNICAT</div>
+            <p class="text-[10px] tracking-widest text-white/50 mt-2">FOUNDER & FORMER TECHNICAL DIRECTOR</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     06. OUR EXPERTISE
+     IMAGE: Technical expedition truck.
+     File: consulting-expedition.jpg
+     ===================================================== -->
+
+<section id="consulting" class="py-24 lg:py-28 bg-white">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="flex flex-col md:flex-row justify-between md:items-end gap-6 mb-14">
+      <div>
+        <div class="section-label mb-4">WHAT WE DO</div>
+        <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
+          EXPERTISE<br>WITHOUT LIMITS.
+        </h2>
+      </div>
+      <p class="text-gray-500 leading-7 max-w-sm text-sm">
+        One experienced partner. Comprehensive expertise. Solutions designed around your vehicle and your journey.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-gray-200 border border-gray-200">
+
+      <a href="#contact" class="bg-white p-8 lg:p-10 hover:bg-paper transition group">
+        <span class="display text-5xl text-orange">01</span>
+        <h3 class="display text-3xl font-bold mt-7 uppercase">CONSULTING</h3>
+        <p class="text-gray-500 text-sm leading-7 mt-4">
+          Independent expertise for planning, designing and building your expedition vehicle.
+        </p>
+        <div class="mt-8 text-orange font-bold text-sm group-hover:translate-x-2 transition">EXPLORE →</div>
+      </a>
+
+      <a href="#support" class="bg-white p-8 lg:p-10 hover:bg-paper transition group">
+        <span class="display text-5xl text-orange">02</span>
+        <h3 class="display text-3xl font-bold mt-7 uppercase">SUPPORT</h3>
+        <p class="text-gray-500 text-sm leading-7 mt-4">
+          Worldwide vehicle relocation, shipping and practical assistance wherever your journey takes you.
+        </p>
+        <div class="mt-8 text-orange font-bold text-sm group-hover:translate-x-2 transition">EXPLORE →</div>
+      </a>
+
+      <a href="#service" class="bg-white p-8 lg:p-10 hover:bg-paper transition group">
+        <span class="display text-5xl text-orange">03</span>
+        <h3 class="display text-3xl font-bold mt-7 uppercase">SERVICE</h3>
+        <p class="text-gray-500 text-sm leading-7 mt-4">
+          Professional maintenance, repairs, technical upgrades and specialised vehicle solutions.
+        </p>
+        <div class="mt-8 text-orange font-bold text-sm group-hover:translate-x-2 transition">EXPLORE →</div>
+      </a>
+
+      <a href="#products" class="bg-white p-8 lg:p-10 hover:bg-paper transition group">
+        <span class="display text-5xl text-orange">04</span>
+        <h3 class="display text-3xl font-bold mt-7 uppercase">PRODUCTS</h3>
+        <p class="text-gray-500 text-sm leading-7 mt-4">
+          Carefully selected components from specialist manufacturers for demanding applications.
+        </p>
+        <div class="mt-8 text-orange font-bold text-sm group-hover:translate-x-2 transition">EXPLORE →</div>
+      </a>
+
+      <a href="#preowned" class="bg-white p-8 lg:p-10 hover:bg-paper transition group">
+        <span class="display text-5xl text-orange">05</span>
+        <h3 class="display text-3xl font-bold mt-7 uppercase">PREOWNED</h3>
+        <p class="text-gray-500 text-sm leading-7 mt-4">
+          Explore available pre-owned expedition vehicles and enquire about your next adventure.
+        </p>
+        <div class="mt-8 text-orange font-bold text-sm group-hover:translate-x-2 transition">EXPLORE →</div>
+      </a>
+
+      <a href="#contact" class="bg-orange p-8 lg:p-10 text-white hover:bg-[#a95526] transition group">
+        <span class="display text-5xl text-white/60">06</span>
+        <h3 class="display text-3xl font-bold mt-7 uppercase">YOUR PROJECT</h3>
+        <p class="text-white/80 text-sm leading-7 mt-4">
+          Have a specific vehicle requirement or project in mind? Let's discuss your plans.
+        </p>
+        <div class="mt-8 font-bold text-sm group-hover:translate-x-2 transition">LET'S TALK →</div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     07. SUPPORT / GLOBAL REACH
+     IMAGE: Expedition vehicle in remote terrain.
+     File: global-expedition.jpg
+     ===================================================== -->
+
+<section id="support" class="bg-charcoal text-white">
+
+  <div class="grid lg:grid-cols-2">
+
+    <div class="relative min-h-[420px]">
+
+      <!-- REPLACE: global-expedition.jpg
+           Format: Landscape JPG/WebP.
+           Search: "expedition truck remote desert travel".
+           Placement: Left half of Global Support section. -->
+
+      <img src="global.jpg"
+           alt="Expedition vehicle in remote terrain"
+           class="absolute inset-0 w-full h-full object-cover"
+           onerror="this.style.background='#30383B'">
+
+    </div>
+
+    <div class="px-7 py-20 lg:px-20 lg:py-28">
+
+      <div class="section-label mb-5">WHEREVER THE ROAD LEADS</div>
+
+      <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
+        GLOBAL<br>
+        <span class="text-orange">SUPPORT.</span><br>
+        LOCAL KNOW-HOW.
+      </h2>
+
+      <p class="text-white/60 text-sm leading-8 mt-8">
+        Expedition vehicles are built to travel far. Our support is designed to help them get there.
+      </p>
+
+      <div class="space-y-6 mt-10">
+
+        <div class="flex gap-5 border-b border-white/10 pb-5">
+          <span class="text-orange text-2xl">01</span>
+          <div>
+            <h3 class="font-bold">Worldwide Shipping</h3>
+            <p class="text-white/50 text-sm mt-2">International vehicle shipping and logistics coordination.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5 border-b border-white/10 pb-5">
+          <span class="text-orange text-2xl">02</span>
+          <div>
+            <h3 class="font-bold">Vehicle Relocation</h3>
+            <p class="text-white/50 text-sm mt-2">Professional assistance with vehicle transfers and relocation.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-5">
+          <span class="text-orange text-2xl">03</span>
+          <div>
+            <h3 class="font-bold">Technical Assistance</h3>
+            <p class="text-white/50 text-sm mt-2">Practical support for expedition vehicle owners and operators.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <a href="#contact" class="btn-primary inline-block mt-10 px-8 py-4 text-xs font-bold tracking-widest">
+        DISCUSS YOUR REQUIREMENTS →
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     08. SERVICE
+     IMAGE: Workshop repair, supplied photo No. 16.
+     File: ritter-workshop.jpg
+     ===================================================== -->
+
+<section id="service" class="py-24 lg:py-28 bg-paper">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-2 gap-14 items-center">
+
+      <div>
+        <div class="section-label mb-5">TECHNICAL EXCELLENCE</div>
+        <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
+          KEEP MOVING.<br>
+          KEEP <span class="text-orange">EXPLORING.</span>
+        </h2>
+
+        <p class="text-gray-600 leading-8 mt-7">
+          Reliable expedition vehicles require specialised knowledge, quality components and careful technical attention.
+        </p>
+
+        <div class="grid grid-cols-2 gap-7 mt-10">
+          <div class="border-t-2 border-orange pt-4">
+            <h3 class="font-bold text-sm">MAINTENANCE</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-6">Preventive care and technical inspections.</p>
+          </div>
+          <div class="border-t-2 border-orange pt-4">
+            <h3 class="font-bold text-sm">REPAIRS</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-6">Professional troubleshooting and repair solutions.</p>
+          </div>
+          <div class="border-t-2 border-orange pt-4">
+            <h3 class="font-bold text-sm">UPGRADES</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-6">Technical improvements and specialised installations.</p>
+          </div>
+          <div class="border-t-2 border-orange pt-4">
+            <h3 class="font-bold text-sm">TECHNICAL ADVICE</h3>
+            <p class="text-xs text-gray-500 mt-2 leading-6">Expert guidance for your vehicle requirements.</p>
+          </div>
+        </div>
+      </div>
+
+      <div>
+
+        <!-- REPLACE: ritter-workshop.jpg
+             Format: Landscape JPG/WebP.
+             Source: CH photo No. 16, vehicle workshop repair.
+             Placement: Right column, Service section. -->
+
+        <img src="sample service work.jpeg"
+             alt="Expedition truck undergoing technical service"
+             class="w-full h-[400px] lg:h-[490px] object-cover"
+             onerror="this.style.background='#30383B'">
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     09. PRODUCTS
+     IMAGE: Sample wheel, supplied photo No. 5.
+     File: expedition-wheel.jpg
+     Additional product images:
+     expedition-locking-system.jpg
+     expedition-window.jpg
+     expedition-hatch.jpg
+     ===================================================== -->
+
+<section id="products" class="py-24 lg:py-28 bg-white">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="flex flex-col md:flex-row justify-between md:items-end gap-6 mb-12">
+      <div>
+        <div class="section-label mb-4">SPECIALIST COMPONENTS</div>
+        <h2 class="display text-5xl lg:text-7xl font-bold uppercase">
+          ENGINEERED<br>FOR THE JOURNEY.
+        </h2>
+      </div>
+      <p class="text-sm text-gray-500 max-w-sm leading-7">
+        Quality components from specialist manufacturers, selected for demanding expedition vehicle applications.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-5">
+
+      <div class="image-card bg-paper">
+        <!-- REPLACE: expedition-wheel.jpg
+             Source: CH photo No. 5 or No. 6.
+             Format: JPG/WebP, square preferred. -->
+        <img src="Product sample wheel.jpeg"
+             alt="Specialist expedition wheel"
+             class="w-full aspect-square object-cover p-3"
+             onerror="this.style.background='#E9E7E1'">
+        <div class="p-5">
+          <h3 class="display text-2xl font-bold">ALUMINIUM WHEELS</h3>
+          <p class="text-gray-500 text-xs mt-2">Specialist wheel solutions.</p>
+          <a href="#contact" class="text-orange text-xs font-bold inline-block mt-4">ENQUIRE →</a>
+        </div>
+      </div>
+
+      <div class="image-card bg-paper">
+        <!-- REPLACE: expedition-locking-system.jpg
+             Format: JPG/WebP, square preferred.
+             Search: expedition vehicle locking mechanism. -->
+        <img src="Product sample wheel valve.jpeg"
+             alt="Specialist vehicle locking system"
+             class="w-full aspect-square object-cover p-3"
+             onerror="this.style.background='#E9E7E1'">
+        <div class="p-5">
+          <h3 class="display text-2xl font-bold">LOCKING SYSTEMS</h3>
+          <p class="text-gray-500 text-xs mt-2">Specialised security components.</p>
+          <a href="#contact" class="text-orange text-xs font-bold inline-block mt-4">ENQUIRE →</a>
+        </div>
+      </div>
+
+      <div class="image-card bg-paper">
+        <!-- REPLACE: expedition-window.jpg
+             Format: JPG/WebP, square preferred.
+             Search: expedition truck window. -->
+        <img src="truck window.avif"
+             alt="Expedition vehicle window"
+             class="w-full aspect-square object-cover p-3"
+             onerror="this.style.background='#E9E7E1'">
+        <div class="p-5">
+          <h3 class="display text-2xl font-bold">WINDOWS & DOORS</h3>
+          <p class="text-gray-500 text-xs mt-2">Purpose-built vehicle fittings.</p>
+          <a href="#contact" class="text-orange text-xs font-bold inline-block mt-4">ENQUIRE →</a>
+        </div>
+      </div>
+
+      <div class="image-card bg-paper">
+        <!-- REPLACE: expedition-hatch.jpg
+             Format: JPG/WebP, square preferred.
+             Search: expedition vehicle roof hatch. -->
+        <img src="vehicle.jpg"
+             alt="Expedition vehicle hatch"
+             class="w-full aspect-square object-cover p-3"
+             onerror="this.style.background='#E9E7E1'">
+        <div class="p-5">
+          <h3 class="display text-2xl font-bold">HATCHES</h3>
+          <p class="text-gray-500 text-xs mt-2">Specialist access solutions.</p>
+          <a href="#contact" class="text-orange text-xs font-bold inline-block mt-4">ENQUIRE →</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     10. PREOWNED VEHICLES
+     IMPORTANT: BLACK VEHICLE FROM CH PHOTO No. 10.
+     File: preowned-expedition-truck.jpg
+     This is the vehicle CH specifically says is for sale.
+     ===================================================== -->
+
+<section id="preowned" class="bg-ink text-white py-24 lg:py-28">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-[1.2fr_.8fr] gap-12 items-center">
+
+      <div class="image-card relative">
+
+        <!-- REPLACE: preowned-expedition-truck.jpg
+             Source: CH photo No. 10, black preowned vehicle.
+             Format: Landscape JPG/WebP.
+             Placement: Large image on left. -->
+
+        <img src="preowned vehicle sample.JPG"
+             alt="Preowned black expedition truck"
+             class="w-full h-[360px] lg:h-[520px] object-cover"
+             onerror="this.style.background='#30383B'">
+
+        <div class="absolute top-5 left-5 bg-orange text-white text-[10px] tracking-widest font-bold px-5 py-3">
+          AVAILABLE VEHICLE
+        </div>
+
+      </div>
+
+      <div>
+        <div class="section-label mb-5">YOUR NEXT EXPEDITION STARTS HERE</div>
+
+        <h2 class="display text-6xl lg:text-8xl font-bold uppercase leading-[.9]">
+          PREOWNED<br>
+          <span class="text-orange">VEHICLES.</span>
+        </h2>
+
+        <p class="text-white/60 leading-8 mt-8">
+          Looking for an expedition vehicle with proven capabilities?
+        </p>
+
+        <p class="text-white/60 leading-8 mt-4">
+          Explore our selection of pre-owned vehicles and contact us for detailed information, specifications and availability.
+        </p>
+
+        <a href="#contact" class="btn-primary inline-block mt-9 px-8 py-4 text-xs font-bold tracking-widest">
+          REQUEST VEHICLE DETAILS →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     11. REFERENCES / VEHICLE GALLERY
+     Use CH photos No. 8, 11, 12, 14 and 17.
+     Files: reference-01.jpg through reference-04.jpg
+     ===================================================== -->
+
+<section class="py-24 bg-paper">
+
+  <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
+
+    <div class="mb-12">
+      <div class="section-label mb-4">OUR WORLD IN MOTION</div>
+      <h2 class="display text-5xl lg:text-7xl font-bold uppercase">
+        BUILT TO GO<br>BEYOND ORDINARY.
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3">
+
+      <!-- REPLACE: reference-01.jpg
+           Source: CH photo No. 8, yellow expedition truck. -->
+      <div class="image-card">
+        <img src="sample supported vehicle.jpeg" alt="Expedition vehicle reference 1"
+             class="w-full h-[230px] lg:h-[320px] object-cover"
+             onerror="this.style.background='#30383B'">
+      </div>
+
+      <!-- REPLACE: reference-02.jpg
+           Source: CH photo No. 11, desert expedition truck. -->
+      <div class="image-card lg:mt-12">
+        <img src="global-expedition.jpg" alt="Expedition vehicle reference 2"
+             class="w-full h-[230px] lg:h-[320px] object-cover"
+             onerror="this.style.background='#30383B'">
+      </div>
+
+      <!-- REPLACE: reference-03.jpg
+           Source: CH photo No. 12, blue expedition truck. -->
+      <div class="image-card">
+        <img src="sample 2 supported vehicle.jpeg" alt="Expedition vehicle reference 3"
+             class="w-full h-[230px] lg:h-[320px] object-cover"
+             onerror="this.style.background='#30383B'">
+      </div>
+
+      <!-- REPLACE: reference-04.jpg
+           Source: CH photo No. 17, black expedition truck. -->
+      <div class="image-card lg:mt-12">
+        <img src="sample preowned vehicle.JPG" alt="Expedition vehicle reference 4"
+             class="w-full h-[230px] lg:h-[320px] object-cover"
+             onerror="this.style.background='#30383B'">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     12. VIDEO KNOWLEDGE CENTER
+     Video file: video.mp4
+     ===================================================== -->
+
+<section id="news" class="bg-white py-24 lg:py-28">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+
+      <div>
+        <div class="section-label mb-4">KNOWLEDGE SHARED</div>
+        <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
+          LEARN FROM<br>
+          <span class="text-orange">EXPERIENCE.</span>
+        </h2>
+
+        <p class="text-gray-500 leading-8 mt-7">
+          Discover our informational videos covering expedition vehicles, technical topics, practical advice and specialist knowledge.
+        </p>
+
+        <p class="text-gray-500 leading-8 mt-4">
+          Straightforward information for everyone interested in understanding, maintaining and travelling with expedition vehicles.
+        </p>
+
+        <a href="#contact" class="inline-flex items-center gap-4 mt-8 text-xs font-bold tracking-widest border-b-2 border-orange pb-3">
+          EXPLORE OUR VIDEOS <span class="text-orange text-lg">→</span>
+        </a>
+      </div>
+
+      <div class="relative bg-ink aspect-video overflow-hidden">
+        <video class="absolute inset-0 w-full h-full object-cover"
+               controls
+               playsinline
+               preload="metadata"
+               poster="master-video.png"
+               aria-label="Ritter Knowledge Center video">
+          <source src="video.mp4" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     13. CONTACT CTA
+     Background: dark, technical, high contrast.
+     ===================================================== -->
+
+<section class="bg-orange text-white py-20 lg:py-24">
+
+  <div class="max-w-[1200px] mx-auto px-6 lg:px-12 flex flex-col lg:flex-row justify-between lg:items-center gap-10">
+
+    <div>
+      <div class="text-white/70 text-xs tracking-[4px] font-bold mb-5">
+        YOUR EXPEDITION. OUR EXPERIENCE.
+      </div>
+      <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
+        LET'S TALK<br>ABOUT YOUR JOURNEY.
+      </h2>
+    </div>
+
+    <a href="#contact" class="bg-ink text-white px-9 py-5 text-xs font-bold tracking-widest hover:bg-white hover:text-ink transition self-start">
+      CONTACT OUR TEAM →
+    </a>
+
+  </div>
+</section>
+
+
+<!-- =====================================================
+     14. CONTACT / INQUIRY
+     Email address and telephone must be confirmed by CH.
+     ===================================================== -->
+
+<section id="contact" class="bg-paper py-24 lg:py-28">
+
+  <div class="max-w-[1200px] mx-auto px-6 lg:px-12">
+
+    <div class="grid lg:grid-cols-2 gap-16">
+
+      <div>
+        <div class="section-label mb-4">GET IN TOUCH</div>
+        <h2 class="display text-6xl lg:text-8xl font-bold uppercase leading-[.9]">
+          START YOUR<br>
+          <span class="text-orange">CONVERSATION.</span>
+        </h2>
+
+        <p class="text-gray-500 text-sm leading-8 mt-8 max-w-md">
+          Whether you need technical advice, vehicle support, specialist products or information about our pre-owned vehicles, we would be pleased to hear from you.
+        </p>
+
+        <div class="mt-10 space-y-6">
+          <div>
+            <div class="section-label">COMPANY</div>
+            <p class="font-bold mt-2">RITTER GLOBAL SERVICES GmbH</p>
+          </div>
+          <div>
+            <div class="section-label">LOCATION</div>
+            <p class="font-bold mt-2">Germany</p>
+          </div>
+          <div>
+            <div class="section-label">EMAIL</div>
+            <!-- CH: Replace with actual official email address. -->
+            <p class="font-bold mt-2">Contact details to be supplied</p>
+          </div>
+        </div>
+      </div>
+
+      <form id="contact-form" class="bg-white p-7 lg:p-10 shadow-sm">
+
+        <h3 class="display text-3xl font-bold uppercase mb-7">
+          SEND AN INQUIRY
+        </h3>
+
+        <label class="block text-xs font-bold mb-2">YOUR NAME</label>
+        <input required type="text" placeholder="Full name"
+               class="w-full border border-gray-200 px-4 py-4 text-sm mb-5 outline-none focus:border-orange">
+
+        <label class="block text-xs font-bold mb-2">EMAIL ADDRESS</label>
+        <input required type="email" placeholder="Your email address"
+               class="w-full border border-gray-200 px-4 py-4 text-sm mb-5 outline-none focus:border-orange">
+
+        <label class="block text-xs font-bold mb-2">SUBJECT</label>
+        <select class="w-full border border-gray-200 px-4 py-4 text-sm mb-5 bg-white outline-none focus:border-orange">
+          <option>General Inquiry</option>
+          <option>Consulting</option>
+          <option>Technical Support</option>
+          <option>Vehicle Service</option>
+          <option>Products</option>
+          <option>Preowned Vehicles</option>
+        </select>
+
+        <label class="block text-xs font-bold mb-2">YOUR MESSAGE</label>
+        <textarea required rows="5" placeholder="Tell us about your project..."
+                  class="w-full border border-gray-200 px-4 py-4 text-sm mb-6 outline-none focus:border-orange"></textarea>
+
+        <button type="submit" class="btn-primary text-white w-full py-5 text-xs font-bold tracking-widest">
+          SEND YOUR INQUIRY →
+        </button>
+
+        <p class="text-[10px] text-gray-400 mt-4 leading-5">
+          This demonstration form requires connection to a WordPress form plugin or backend before it can send messages.
+        </p>
+
+      </form>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     15. FOOTER
+     ===================================================== -->
+
+<footer class="bg-ink text-white pt-16 pb-8">
+
+  <div class="max-w-[1300px] mx-auto px-6 lg:px-12">
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 pb-14 border-b border-white/10">
+
+      <div>
+         <a href="#" class="flex items-center gap-3">
+        <img src="logo-2.png"
+             alt="Ritter Global Services"
+             class="w-32 h-32 object-contain"
+             onerror="this.style.display='none'">
+      </a>
+        <p class="text-white/45 text-xs leading-7 mt-6 max-w-xs">
+          Nearly 50 years of experience. Independent expertise. Global expedition vehicle solutions.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="text-orange text-xs tracking-widest font-bold mb-6">EXPLORE</h4>
+        <div class="space-y-3 text-white/60 text-xs">
+          <p><a href="#company" class="hover:text-orange">Company</a></p>
+          <p><a href="#consulting" class="hover:text-orange">Consulting</a></p>
+          <p><a href="#support" class="hover:text-orange">Support</a></p>
+          <p><a href="#service" class="hover:text-orange">Service</a></p>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-orange text-xs tracking-widest font-bold mb-6">DISCOVER</h4>
+        <div class="space-y-3 text-white/60 text-xs">
+          <p><a href="#products" class="hover:text-orange">Products</a></p>
+          <p><a href="#preowned" class="hover:text-orange">Preowned Vehicles</a></p>
+          <p><a href="#news" class="hover:text-orange">News & Videos</a></p>
+          <p><a href="#contact" class="hover:text-orange">Contact</a></p>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-orange text-xs tracking-widest font-bold mb-6">OUR PROMISE</h4>
+        <p class="text-white/60 text-xs leading-7">
+          Experience. Technical knowledge. Reliable support. Wherever the journey leads.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="flex flex-col md:flex-row justify-between gap-4 pt-8 text-[10px] text-white/35">
+      <p>© 2026 RITTER GLOBAL SERVICES GmbH. All rights reserved.</p>
+      <div class="flex flex-wrap gap-6">
+        <a href="#" class="hover:text-white">Imprint</a>
+        <a href="#" class="hover:text-white">Privacy Policy</a>
+        <a href="#" class="hover:text-white">Cookie Settings</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+     Mobile menu, language switch and demo contact form.
+     ===================================================== -->
+
+<script>
+
+const menuToggle = document.getElementById('menu-toggle');
+const mobileMenu = document.getElementById('mobile-menu');
+
+menuToggle.addEventListener('click', () => {
+  const isHidden = mobileMenu.classList.toggle('hidden');
+  menuToggle.setAttribute('aria-expanded', String(!isHidden));
+  menuToggle.textContent = isHidden ? '☰' : '✕';
+});
+
+function closeMenu() {
+  mobileMenu.classList.add('hidden');
+  menuToggle.textContent = '☰';
+  menuToggle.setAttribute('aria-expanded', 'false');
+}
+
+// English / German language switch.
+// This starter translates elements with data-en and data-de.
+// Extend these attributes when the complete German translation is supplied.
+
+function setLanguage(lang) {
+  document.documentElement.lang = lang;
+
+  document.querySelectorAll('[data-en]').forEach(element => {
+    element.textContent = element.getAttribute('data-' + lang);
+  });
+
+  document.getElementById('lang-en').classList.toggle('text-orange', lang === 'en');
+  document.getElementById('lang-en').classList.toggle('text-white/60', lang !== 'en');
+
+  document.getElementById('lang-de').classList.toggle('text-orange', lang === 'de');
+  document.getElementById('lang-de').classList.toggle('text-white/60', lang !== 'de');
+}
+
+// Demo inquiry form.
+// Connect to WordPress backend or a form plugin before launch.
+
+document.getElementById('contact-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Thank you for your inquiry! Please connect this form to the company email system before publishing.');
+});
+
+</script>
+
+</body>
+</html>
