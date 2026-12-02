@@ -76,8 +76,7 @@ body { font-family:'DM Sans',sans-serif; }
 
 <div class="bg-orange text-white px-5 py-2.5 text-center text-xs md:text-sm font-semibold tracking-wide">
   <span class="mr-2">●</span>
-  <span data-en="LATEST NEWS — Discover our latest expedition vehicle projects and services."
-        data-de="AKTUELLE NEWS — Entdecken Sie unsere neuesten Expeditionsfahrzeug-Projekte und Services.">
+  <span>
     LATEST NEWS — Discover our latest expedition vehicle projects and services.
   </span>
   <a href="#news" class="underline ml-2">Read more →</a>
@@ -179,9 +178,7 @@ body { font-family:'DM Sans',sans-serif; }
         YOU <span class="text-orange">FURTHER.</span>
       </h1>
 
-      <p class="text-white/75 text-base lg:text-lg max-w-xl leading-8 mt-8"
-         data-en="Nearly 50 years of expedition vehicle expertise. From expert consulting and technical solutions to worldwide support — we help you go further."
-         data-de="Fast 50 Jahre Erfahrung mit Expeditionsfahrzeugen. Von fachkundiger Beratung bis zum weltweiten Support — wir bringen Sie weiter.">
+      <p class="text-white/75 text-base lg:text-lg max-w-xl leading-8 mt-8">
         Nearly 50 years of expedition vehicle expertise. From expert consulting and technical solutions to worldwide support — we help you go further.
       </p>
 
@@ -465,7 +462,7 @@ body { font-family:'DM Sans',sans-serif; }
       <div class="section-label mb-5">WHEREVER THE ROAD LEADS</div>
 
       <h2 class="display text-5xl lg:text-7xl font-bold uppercase leading-none">
-        GLOBAL<br>
+        WORLDWIDE<br>
         <span class="text-orange">SUPPORT.</span><br>
         LOCAL KNOW-HOW.
       </h2>
@@ -1013,28 +1010,237 @@ menuToggle.addEventListener('click', () => {
   const isHidden = mobileMenu.classList.toggle('hidden');
   menuToggle.setAttribute('aria-expanded', String(!isHidden));
   menuToggle.textContent = isHidden ? '☰' : '✕';
+  menuToggle.setAttribute('aria-label', localizedText(isHidden ? 'Open navigation' : 'Close navigation', document.documentElement.lang));
 });
 
 function closeMenu() {
   mobileMenu.classList.add('hidden');
   menuToggle.textContent = '☰';
   menuToggle.setAttribute('aria-expanded', 'false');
+  menuToggle.setAttribute('aria-label', localizedText('Open navigation', document.documentElement.lang));
 }
 
-// English / German language switch.
-// This starter translates elements with data-en and data-de.
-// Extend these attributes when the complete German translation is supplied.
+const germanTranslations = {
+  'LATEST NEWS — Discover our latest expedition vehicle projects and services.': 'AKTUELLES — Entdecken Sie unsere neuesten Expeditionsfahrzeug-Projekte und Services.',
+  'RITTER GLOBAL SERVICES | Expedition Vehicle Experts': 'RITTER GLOBAL SERVICES | Experten für Expeditionsfahrzeuge',
+  'Nearly 50 years of expedition vehicle expertise. Global consulting, technical support, service, products and preowned expedition vehicles.': 'Fast 50 Jahre Erfahrung mit Expeditionsfahrzeugen. Weltweite Beratung, technischer Support, Service, Produkte und gebrauchte Expeditionsfahrzeuge.',
+  'Ritter Global Services headquarters': 'Hauptsitz von Ritter Global Services',
+  'Thomas Ritter': 'Thomas Ritter',
+  'Expedition vehicle in remote terrain': 'Expeditionsfahrzeug in abgelegenem Gelände',
+  'Expedition truck undergoing technical service': 'Expeditionsfahrzeug bei der technischen Wartung',
+  'Specialist expedition wheel': 'Spezialrad für Expeditionsfahrzeuge',
+  'Specialist vehicle locking system': 'Spezial-Verriegelungssystem für Fahrzeuge',
+  'Expedition vehicle window': 'Fenster für Expeditionsfahrzeuge',
+  'Expedition vehicle hatch': 'Luke für Expeditionsfahrzeuge',
+  'Preowned black expedition truck': 'Gebrauchter schwarzer Expeditions-Lkw',
+  'Expedition vehicle reference 1': 'Expeditionsfahrzeug – Referenz 1',
+  'Expedition vehicle reference 2': 'Expeditionsfahrzeug – Referenz 2',
+  'Expedition vehicle reference 3': 'Expeditionsfahrzeug – Referenz 3',
+  'Expedition vehicle reference 4': 'Expeditionsfahrzeug – Referenz 4',
+  'Read more →': 'Mehr erfahren →',
+  'HOME': 'START',
+  'COMPANY': 'UNTERNEHMEN',
+  'CONSULTING': 'BERATUNG',
+  'SUPPORT': 'UNTERSTÜTZUNG',
+  'SERVICE': 'SERVICE',
+  'PRODUCTS': 'PRODUKTE',
+  'PREOWNED': 'GEBRAUCHTFAHRZEUGE',
+  'CONTACT': 'KONTAKT',
+  'Contact': 'Kontakt',
+  'Company': 'Unternehmen',
+  'Support': 'Unterstützung',
+  'Germany': 'Deutschland',
+  'NEWS': 'AKTUELLES',
+  'GET IN TOUCH ↗': 'KONTAKT AUFNEHMEN ↗',
+  'EXPERIENCE': 'ERFAHRUNG',
+  'THAT TAKES': 'DIE SIE',
+  'YOU': 'WEITERBRINGT.',
+  'FURTHER.': '',
+  'Nearly 50 years of expedition vehicle expertise. From expert consulting and technical solutions to worldwide support — we help you go further.': 'Fast 50 Jahre Erfahrung mit Expeditionsfahrzeugen. Von fachkundiger Beratung und technischen Lösungen bis zur weltweiten Unterstützung – wir bringen Sie weiter.',
+  'EXPLORE OUR SERVICES →': 'UNSERE LEISTUNGEN ENTDECKEN →',
+  'OUR STORY': 'UNSERE GESCHICHTE',
+  'YEARS OF EXPERIENCE*': 'JAHRE ERFAHRUNG*',
+  'WORLDWIDE SUPPORT': 'WELTWEITE UNTERSTÜTZUNG',
+  'VEHICLE EXPERTISE': 'FAHRZEUG-KNOW-HOW',
+  "*Thomas Ritter's industry experience. Nearly 50 years.": '*Thomas Ritters Branchenerfahrung: fast 50 Jahre.',
+  'BUILT FOR THE JOURNEY': 'FÜR DIE REISE GEMACHT',
+  'WHO WE ARE': 'WER WIR SIND',
+  'KNOW-HOW': 'KNOW-HOW',
+  'BUILT OVER': 'ÜBER JAHRZEHNTE',
+  'DECADES.': 'GEWACHSEN.',
+  'RITTER GLOBAL SERVICES GmbH is your experienced partner for expedition vehicles and specialised vehicle solutions.': 'RITTER GLOBAL SERVICES GmbH ist Ihr erfahrener Partner für Expeditionsfahrzeuge und spezialisierte Fahrzeuglösungen.',
+  'We combine decades of practical experience with independent technical expertise to help clients plan, build, maintain and operate expedition vehicles around the world.': 'Wir verbinden jahrzehntelange Praxiserfahrung mit unabhängiger technischer Expertise, damit unsere Kunden Expeditionsfahrzeuge weltweit planen, bauen, warten und betreiben können.',
+  'From the first concept to long-term technical support, we stand alongside our clients throughout their journey.': 'Vom ersten Konzept bis zur langfristigen technischen Unterstützung begleiten wir unsere Kunden auf jedem Schritt ihrer Reise.',
+  'DISCOVER RITTER': 'RITTER ENTDECKEN',
+  'A journey shaped by experience, innovation and a passion for expedition vehicles.': 'Eine Erfolgsgeschichte geprägt von Erfahrung, Innovation und Leidenschaft für Expeditionsfahrzeuge.',
+  'THE EXPERIENCE BEHIND THE NAME': 'DIE ERFAHRUNG HINTER DEM NAMEN',
+  'EXPEDITION VEHICLE EXPERT': 'EXPERTE FÜR EXPEDITIONSFAHRZEUGE',
+  'KNOWLEDGE': 'WISSEN,',
+  'THAT GOES': 'DAS WEIT',
+  'BEYOND.': 'HINAUSGEHT.',
+  'With nearly five decades in the expedition vehicle industry, Thomas Ritter brings extensive practical and technical knowledge to every project.': 'Mit fast fünf Jahrzehnten Erfahrung in der Expeditionsfahrzeugbranche bringt Thomas Ritter umfassendes Praxis- und Fachwissen in jedes Projekt ein.',
+  'As founder and former Technical Director of UNICAT GmbH, he played an important role in the development and engineering of specialised expedition vehicles.': 'Als Gründer und ehemaliger Technischer Leiter der UNICAT GmbH spielte er eine wichtige Rolle bei der Entwicklung und Konstruktion spezialisierter Expeditionsfahrzeuge.',
+  'Today, this experience is the foundation of RITTER GLOBAL SERVICES — providing independent advice, technical solutions and reliable support for expedition vehicle owners worldwide.': 'Heute bildet diese Erfahrung das Fundament von RITTER GLOBAL SERVICES – mit unabhängiger Beratung, technischen Lösungen und zuverlässiger Unterstützung für Expeditionsfahrzeugbesitzer weltweit.',
+  'YEARS IN THE INDUSTRY': 'JAHRE IN DER BRANCHE',
+  'FOUNDER & FORMER TECHNICAL DIRECTOR': 'GRÜNDER & EHEMALIGER TECHNISCHER LEITER',
+  'WHAT WE DO': 'WAS WIR TUN',
+  'EXPERTISE': 'EXPERTISE',
+  'WITHOUT LIMITS.': 'OHNE GRENZEN.',
+  'One experienced partner. Comprehensive expertise. Solutions designed around your vehicle and your journey.': 'Ein erfahrener Partner. Umfassendes Know-how. Lösungen, abgestimmt auf Ihr Fahrzeug und Ihre Reise.',
+  'Independent expertise for planning, designing and building your expedition vehicle.': 'Unabhängige Expertise für die Planung, Konzeption und den Bau Ihres Expeditionsfahrzeugs.',
+  'EXPLORE →': 'MEHR ERFAHREN →',
+  'Worldwide vehicle relocation, shipping and practical assistance wherever your journey takes you.': 'Weltweite Fahrzeugüberführungen, Transporte und praktische Hilfe – wohin Ihre Reise Sie auch führt.',
+  'Professional maintenance, repairs, technical upgrades and specialised vehicle solutions.': 'Professionelle Wartung, Reparaturen, technische Aufrüstungen und spezialisierte Fahrzeuglösungen.',
+  'Carefully selected components from specialist manufacturers for demanding applications.': 'Sorgfältig ausgewählte Komponenten spezialisierter Hersteller für anspruchsvolle Einsätze.',
+  'Explore available pre-owned expedition vehicles and enquire about your next adventure.': 'Entdecken Sie unsere verfügbaren gebrauchten Expeditionsfahrzeuge und fragen Sie Ihr nächstes Abenteuer an.',
+  'YOUR PROJECT': 'IHR PROJEKT',
+  "Have a specific vehicle requirement or project in mind? Let's discuss your plans.": 'Haben Sie spezielle Fahrzeuganforderungen oder ein konkretes Projekt im Sinn? Lassen Sie uns darüber sprechen.',
+  "LET'S TALK →": 'SPRECHEN WIR DARÜBER →',
+  'WHEREVER THE ROAD LEADS': 'WOHIN DIE REISE AUCH FÜHRT',
+  'GLOBAL': 'GLOBAL',
+  'WORLDWIDE': 'WELTWEITE',
+  'SUPPORT.': 'UNTERSTÜTZUNG.',
+  'LOCAL KNOW-HOW.': 'LOKALES KNOW-HOW.',
+  'Expedition vehicles are built to travel far. Our support is designed to help them get there.': 'Expeditionsfahrzeuge sind für weite Reisen gebaut. Unsere Unterstützung bringt sie ans Ziel.',
+  'Worldwide Shipping': 'Weltweite Fahrzeugtransporte',
+  'International vehicle shipping and logistics coordination.': 'Internationaler Fahrzeugtransport und Logistikkoordination.',
+  'Vehicle Relocation': 'Fahrzeugüberführungen',
+  'Professional assistance with vehicle transfers and relocation.': 'Professionelle Unterstützung bei Fahrzeugtransporten und Überführungen.',
+  'Technical Assistance': 'Technische Unterstützung',
+  'Practical support for expedition vehicle owners and operators.': 'Praktische Unterstützung für Besitzer und Betreiber von Expeditionsfahrzeugen.',
+  'DISCUSS YOUR REQUIREMENTS →': 'BESPRECHEN SIE IHRE ANFORDERUNGEN →',
+  'TECHNICAL EXCELLENCE': 'TECHNISCHE EXZELLENZ',
+  'KEEP MOVING.': 'BLEIBEN SIE MOBIL.',
+  'KEEP': 'BLEIBEN SIE',
+  'EXPLORING.': 'ENTDECKUNGSFREUDIG.',
+  'Reliable expedition vehicles require specialised knowledge, quality components and careful technical attention.': 'Zuverlässige Expeditionsfahrzeuge benötigen Spezialwissen, hochwertige Komponenten und sorgfältige technische Betreuung.',
+  'MAINTENANCE': 'WARTUNG',
+  'Preventive care and technical inspections.': 'Vorbeugende Pflege und technische Inspektionen.',
+  'REPAIRS': 'REPARATUREN',
+  'Professional troubleshooting and repair solutions.': 'Professionelle Fehlerdiagnose und Reparaturlösungen.',
+  'UPGRADES': 'AUFRÜSTUNGEN',
+  'Technical improvements and specialised installations.': 'Technische Verbesserungen und spezialisierte Einbauten.',
+  'TECHNICAL ADVICE': 'TECHNISCHE BERATUNG',
+  'Expert guidance for your vehicle requirements.': 'Fachkundige Beratung zu Ihren Fahrzeuganforderungen.',
+  'SPECIALIST COMPONENTS': 'SPEZIALKOMPONENTEN',
+  'ENGINEERED': 'ENTWICKELT',
+  'FOR THE JOURNEY.': 'FÜR DIE REISE.',
+  'Quality components from specialist manufacturers, selected for demanding expedition vehicle applications.': 'Qualitätskomponenten spezialisierter Hersteller, ausgewählt für anspruchsvolle Expeditionsfahrzeuge.',
+  'ALUMINIUM WHEELS': 'ALUMINIUMFELGEN',
+  'Specialist wheel solutions.': 'Spezielle Radlösungen.',
+  'ENQUIRE →': 'ANFRAGEN →',
+  'LOCKING SYSTEMS': 'VERRIEGELUNGSSYSTEME',
+  'Specialised security components.': 'Spezialisierte Sicherheitskomponenten.',
+  'WINDOWS & DOORS': 'FENSTER & TÜREN',
+  'Purpose-built vehicle fittings.': 'Speziell entwickelte Fahrzeugausstattungen.',
+  'HATCHES': 'LUKEN',
+  'Specialist access solutions.': 'Spezielle Zugangslösungen.',
+  'AVAILABLE VEHICLE': 'FAHRZEUG VERFÜGBAR',
+  'YOUR NEXT EXPEDITION STARTS HERE': 'IHR NÄCHSTES ABENTEUER BEGINNT HIER',
+  'VEHICLES.': '',
+  'Looking for an expedition vehicle with proven capabilities?': 'Suchen Sie ein bewährtes Expeditionsfahrzeug?',
+  'Explore our selection of pre-owned vehicles and contact us for detailed information, specifications and availability.': 'Entdecken Sie unsere Auswahl an Gebrauchtfahrzeugen und kontaktieren Sie uns für Details, technische Daten und Verfügbarkeit.',
+  'REQUEST VEHICLE DETAILS →': 'FAHRZEUGDETAILS ANFRAGEN →',
+  'OUR WORLD IN MOTION': 'UNSERE WELT IN BEWEGUNG',
+  'BUILT TO GO': 'GEMACHT, UM',
+  'BEYOND ORDINARY.': 'AUSSERGEWÖHNLICHES ZU ERLEBEN.',
+  'KNOWLEDGE SHARED': 'WISSEN TEILEN',
+  'LEARN FROM': 'LERNEN SIE AUS',
+  'EXPERIENCE.': 'ERFAHRUNG.',
+  'Discover our informational videos covering expedition vehicles, technical topics, practical advice and specialist knowledge.': 'Entdecken Sie unsere Informationsvideos zu Expeditionsfahrzeugen, technischen Themen, praktischen Tipps und Fachwissen.',
+  'Straightforward information for everyone interested in understanding, maintaining and travelling with expedition vehicles.': 'Verständliche Informationen für alle, die Expeditionsfahrzeuge kennenlernen, warten und damit reisen möchten.',
+  'EXPLORE OUR VIDEOS': 'UNSERE VIDEOS ENTDECKEN',
+  'Ritter Knowledge Center video': 'Video aus dem Ritter Knowledge Center',
+  'Your browser does not support HTML video.': 'Ihr Browser unterstützt keine HTML-Videos.',
+  'YOUR EXPEDITION. OUR EXPERIENCE.': 'IHR ABENTEUER. UNSERE ERFAHRUNG.',
+  "LET'S TALK": 'LASSEN SIE UNS',
+  'ABOUT YOUR JOURNEY.': 'ÜBER IHRE REISE SPRECHEN.',
+  'CONTACT OUR TEAM →': 'KONTAKTIEREN SIE UNSER TEAM →',
+  'GET IN TOUCH': 'KONTAKT',
+  'START YOUR': 'BEGINNEN SIE',
+  'CONVERSATION.': 'DAS GESPRÄCH.',
+  'Whether you need technical advice, vehicle support, specialist products or information about our pre-owned vehicles, we would be pleased to hear from you.': 'Ob Sie technische Beratung, Unterstützung rund ums Fahrzeug, Spezialprodukte oder Informationen zu unseren Gebrauchtfahrzeugen benötigen – wir freuen uns auf Ihre Nachricht.',
+  'LOCATION': 'STANDORT',
+  'EMAIL': 'E-MAIL',
+  'Contact details to be supplied': 'Kontaktdaten folgen',
+  'SEND AN INQUIRY': 'ANFRAGE SENDEN',
+  'YOUR NAME': 'IHR NAME',
+  'Full name': 'Vor- und Nachname',
+  'EMAIL ADDRESS': 'E-MAIL-ADRESSE',
+  'Your email address': 'Ihre E-Mail-Adresse',
+  'SUBJECT': 'BETREFF',
+  'General Inquiry': 'Allgemeine Anfrage',
+  'Consulting': 'Beratung',
+  'Technical Support': 'Technischer Support',
+  'Vehicle Service': 'Fahrzeugservice',
+  'Preowned Vehicles': 'Gebrauchtfahrzeuge',
+  'YOUR MESSAGE': 'IHRE NACHRICHT',
+  'Tell us about your project...': 'Erzählen Sie uns von Ihrem Projekt ...',
+  'SEND YOUR INQUIRY →': 'ANFRAGE ABSENDEN →',
+  'This demonstration form requires connection to a WordPress form plugin or backend before it can send messages.': 'Dieses Demoformular muss vor dem Versand von Nachrichten mit einem WordPress-Formular-Plugin oder einem Backend verbunden werden.',
+  'Nearly 50 years of experience. Independent expertise. Global expedition vehicle solutions.': 'Fast 50 Jahre Erfahrung. Unabhängige Expertise. Weltweite Lösungen für Expeditionsfahrzeuge.',
+  'EXPLORE': 'ENTDECKEN',
+  'DISCOVER': 'MEHR ERFAHREN',
+  'Products': 'Produkte',
+  'News & Videos': 'Aktuelles & Videos',
+  'Our Promise': 'UNSER VERSPRECHEN',
+  'OUR PROMISE': 'UNSER VERSPRECHEN',
+  'Experience. Technical knowledge. Reliable support. Wherever the journey leads.': 'Erfahrung. Technisches Know-how. Zuverlässige Unterstützung. Wohin die Reise auch führt.',
+  '© 2026 RITTER GLOBAL SERVICES GmbH. All rights reserved.': '© 2026 RITTER GLOBAL SERVICES GmbH. Alle Rechte vorbehalten.',
+  'Imprint': 'Impressum',
+  'Privacy Policy': 'Datenschutzerklärung',
+  'Cookie Settings': 'Cookie-Einstellungen',
+  'Open navigation': 'Navigation öffnen',
+  'Close navigation': 'Navigation schließen',
+  'Thank you for your inquiry! Please connect this form to the company email system before publishing.': 'Vielen Dank für Ihre Anfrage! Bitte verbinden Sie das Formular vor der Veröffentlichung mit dem E-Mail-System des Unternehmens.'
+};
+
+const originalTextNodes = new WeakMap();
+const originalAttributes = new WeakMap();
+const originalTitle = document.title;
+const descriptionMeta = document.querySelector('meta[name="description"]');
+const originalDescription = descriptionMeta.content;
+
+function localizedText(text, lang) {
+  return lang === 'de' && Object.prototype.hasOwnProperty.call(germanTranslations, text)
+    ? germanTranslations[text]
+    : text;
+}
 
 function setLanguage(lang) {
+  if (lang !== 'en' && lang !== 'de') return;
+
   document.documentElement.lang = lang;
 
-  document.querySelectorAll('[data-en]').forEach(element => {
-    element.textContent = element.getAttribute('data-' + lang);
+  const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  let node;
+  while ((node = walker.nextNode())) {
+    if (!originalTextNodes.has(node)) originalTextNodes.set(node, node.nodeValue);
+    const original = originalTextNodes.get(node);
+    const match = original.match(/^(\s*)([\s\S]*?)(\s*)$/);
+    const translated = localizedText(match[2], lang);
+    if (translated !== match[2]) node.nodeValue = match[1] + translated + match[3];
+    else node.nodeValue = original;
+  }
+
+  document.querySelectorAll('[alt], [placeholder], [aria-label]').forEach(element => {
+    ['alt', 'placeholder', 'aria-label'].forEach(attribute => {
+      if (!element.hasAttribute(attribute)) return;
+      if (!originalAttributes.has(element)) originalAttributes.set(element, {});
+      const originals = originalAttributes.get(element);
+      if (!(attribute in originals)) originals[attribute] = element.getAttribute(attribute);
+      element.setAttribute(attribute, localizedText(originals[attribute], lang));
+    });
   });
+
+  const menuIsOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+  menuToggle.setAttribute('aria-label', localizedText(menuIsOpen ? 'Close navigation' : 'Open navigation', lang));
+
+  document.title = localizedText(originalTitle, lang);
+  descriptionMeta.content = localizedText(originalDescription, lang);
 
   document.getElementById('lang-en').classList.toggle('text-orange', lang === 'en');
   document.getElementById('lang-en').classList.toggle('text-white/60', lang !== 'en');
-
   document.getElementById('lang-de').classList.toggle('text-orange', lang === 'de');
   document.getElementById('lang-de').classList.toggle('text-white/60', lang !== 'de');
 }
@@ -1044,7 +1250,7 @@ function setLanguage(lang) {
 
 document.getElementById('contact-form').addEventListener('submit', function(e) {
   e.preventDefault();
-  alert('Thank you for your inquiry! Please connect this form to the company email system before publishing.');
+  alert(localizedText('Thank you for your inquiry! Please connect this form to the company email system before publishing.', document.documentElement.lang));
 });
 
 </script>
